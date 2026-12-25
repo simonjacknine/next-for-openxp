@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: NEXT! for OpenXP
+## Category: Quests
+## Notes: Follow the targets in your active OpenXP guide with NEXT!.
+## Notes-deDE: Mit NEXT! die Ziele deines aktiven OpenXP-Guides auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: OpenXP
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Plugin.lua
