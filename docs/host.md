@@ -1,6 +1,10 @@
 # OpenXP guide contract
 
-The Forever pilot uses interface `16001`. `NextOpenXP` 1.0.0 registers `jacknine.next.openxp` with NextConnectAPI 1.0 as the `targetSource` for `guide:openxp`. The 2.0 Core alpha hands off that slot through Connect. The standalone 1.9.x package keeps its bundled adapter.
+`NextOpenXP` 1.0.0 registers `jacknine.next.openxp` with NextConnectAPI 1.0 as the `targetSource` for `guide:openxp`. The 2.0 Core alpha hands off that slot through Connect. The standalone 1.9.x package keeps its bundled adapter.
+
+**Client preview** · WoW Forever, Classic Era. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[OpenXP.toc](https://github.com/mjared123/OpenXP/blob/819e10fadba5e9e2dbd12f0609cc7c10d36cab1c/OpenXP/OpenXP.toc) lists 11509 and 16001. Exercise API 2 and a step change on both.
 
 ## Verified upstream
 

@@ -73,7 +73,7 @@ def test_registers_only_forever_guide_and_probes_without_reading_targets(lua):
         assert(spec.title == "OpenXP" and spec.version == "1.0.0")
         assert(spec.apiMajor == 1 and spec.minApiMinor == 0)
         assert(#spec.capabilities == 1 and spec.capabilities[1] == "targetSource")
-        assert(#spec.interfaces == 1 and spec.interfaces[1] == 16001)
+        assert(table.concat(spec.interfaces, ", ") == "16001, 11509")
         assert(#spec.upstream == 1 and spec.upstream[1] == "OpenXP")
         assert(spec.minHostVersion == "2.1.3")
         assert(plugin.IsAvailable() == true)

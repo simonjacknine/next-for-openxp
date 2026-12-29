@@ -140,6 +140,6 @@ end
 connect.RegisterPlugin({
     id="jacknine.next.openxp", logicalSourceId="guide:openxp",
     title="OpenXP", version="1.0.0", apiMajor=1, minApiMinor=0,
-    upstream={"OpenXP"}, minHostVersion="2.1.3", interfaces={16001},
+    upstream={"OpenXP"}, minHostVersion="2.1.3", interfaces={16001, 11509},
     capabilities={"targetSource"},
 }, adapter)

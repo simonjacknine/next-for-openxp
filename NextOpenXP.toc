@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 11509
 ## Title: NEXT! for OpenXP
 ## Category: Quests
 ## Notes: Follow the targets in your active OpenXP guide with NEXT!.
